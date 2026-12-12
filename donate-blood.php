@@ -29,8 +29,8 @@ class script{
 
         public function __construct(){
 
-                $server = "mysqldb";
-                $user = "root";
+                $server = "blood-bank-db.c3m6seam8wcl.us-east-2.rds.amazonaws.com";
+                $user = "admin";
                 $pass = "admin123";
                 $db = "customers";
 
